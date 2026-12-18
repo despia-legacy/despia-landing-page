@@ -37,11 +37,11 @@
               </stack>
               <stack class="ds sitelovable-k">
                 <stack class="ds sitelovable-l">
-                  <text class="ds-cliptext ds ds-inline sitelovable-m" value="One web app.
-    Both stores."/>
+                  <text class="ds-cliptext ds ds-inline sitelovable-m" value="Your app.
+    Your keys."/>
                 </stack>
                 <stack class="ds ds-inline sitelovable-n">
-                  <text class="ds ds-text" value="Fix a screen once in Lovable. Publish your website and the same fix reaches your iOS and Android apps without a new store submission."/>
+                  <text class="ds ds-text" value="Build in Lovable. Ship web fixes over the air. Keep your store listings, export your native source code and download your Android upload key."/>
                 </stack>
               </stack>
               <pressable class="ds ds-a sitelovable-o" href="https://v3.despia.com/" on:tap="dsx.module.tracking.goal({ name: 'hero_start' })">
@@ -240,7 +240,7 @@
                       </stack>
                     </stack>
                     <stack class="ds ds-inline sitelovable-35">
-                      <text class="ds ds-text" value="Publish web fixes from Lovable. Rebuild for native changes. "/>
+                      <text class="ds ds-text" value="Ship urgent web fixes and A/B test layouts without a new app build. "/>
                       <stack class="ds ds-inline sitelovable-36">
                         <text class="ds ds-text" value="Web updates"/>
                       </stack>
@@ -280,7 +280,7 @@
                       </stack>
                       <stack class="ds sitelovable-3s">
                         <stack class="ds sitelovable-3t">
-                          <list class="ds-repeat" key="index" bind="['One shared web UI', 'Web fixes over the air', 'Home Screen widgets', 'Siri Shortcuts', 'Share extensions', 'RevenueCat built in', 'Your own upload key']">
+                          <list class="ds-repeat" key="index" bind="['One shared web UI', 'Web fixes over the air', 'Home Screen widgets', 'Siri Shortcuts', 'Share extensions', 'RevenueCat built in', 'Download your upload key']">
                             <stack class="ds sitelovable-3u">
                               <svg class="ds ds-svg sitelovable-3v" src="&lt;svg width=&quot;22&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; height=&quot;22&quot; viewBox=&quot;0 0 24 24&quot; preserveAspectRatio=&quot;xMidYMid meet&quot;&gt;&lt;path d=&quot;M12 2C6.486 2 2 6.486 2 12s4.486 10 10 10s10-4.486 10-10S17.514 2 12 2zm-1.999 14.413l-3.713-3.705L7.7 11.292l2.299 2.295l5.294-5.294l1.414 1.414l-6.706 6.706z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/svg&gt;"/>
                               <stack class="ds ds-inline sitelovable-3w">
@@ -442,16 +442,10 @@
               </stack>
               <stack class="ds sitelovable-5o">
                 <stack class="ds ds-inline sitelovable-5p">
-                  <text class="ds ds-text" value="Convinced?"/>
-                  <stack class="ds ds-inline sitelovable-5q">
-                    <text class="ds ds-text" value=" - "/>
-                  </stack>
-                  <stack class="ds ds-inline sitelovable-5r">
-                    <text class="ds ds-text" value="Let's Start"/>
-                  </stack>
+                  <text class="ds ds-text" value="Stay by choice."/>
                 </stack>
                 <stack class="ds ds-inline sitelovable-5s">
-                  <text class="ds ds-text" value="Use your own domain from day one. Move your web project to Claude Code, Codex or Cursor later and keep the same app, store listings and update path."/>
+                  <text class="ds ds-text" value="Use your own domain from day one. Move to Claude Code, Codex or Cursor and keep shipping web updates to the same installed app."/>
                 </stack>
               </stack>
               <pressable class="ds ds-a sitelovable-5t" href="https://setup.despia.com/platform-support/lovable" on:tap="dsx.module.tracking.goal({ name: 'end_cta' })">
