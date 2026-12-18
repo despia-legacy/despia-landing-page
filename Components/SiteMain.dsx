@@ -465,7 +465,7 @@
                     <text class="ds ds-text" value="You press a button and your app builds. "/>
                   </stack>
                   <text class="ds ds-text" value=" Follow our "/>
-                  <pressable class="ds ds-a sitemain-5o" href="https://lovable.despia.com/default-guide/how-it-works">
+                  <pressable class="ds ds-a sitemain-5o" href="https://setup.despia.com/lovable/connect-mcp">
                     <text class="ds ds-text" value="quick setup guide"/>
                   </pressable>
                   <text class="ds ds-text" value=" and your builds succeed every time.
